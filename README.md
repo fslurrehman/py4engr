@@ -1,5 +1,13 @@
 # py4engr
-Python Programing tutorial for Engineers
+
+Python programming tutorials for engineers.
+
+## Current course: Python 4 Engineers (Fall 2026)
+
+[Browse the course notebooks, Colab launch links, Mini Project and Engineering GUI reader](course-2026/README.md).
+
+## Legacy Binder tutorial
+
 
 This repo is for engineers and beginners who are new to python programming. 
 
