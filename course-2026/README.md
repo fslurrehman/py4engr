@@ -2,6 +2,13 @@
 
 Course notebooks for CE-231L Computer Programming Lab. The notebook files are exact snapshots of the 23 current viewer-shared Google Colab lessons, including the two Mini Project notebooks and the Engineering GUI lesson. Existing Drive notebooks remain the launch versions. GitHub previews notebooks statically; use the Colab links to open and run them.
 
+## Download the complete course
+
+- [All 23 notebooks in one ZIP](downloads/P4E%20-%20All%2023%20notebooks.zip)
+- [Complete 28-chapter reader (PDF)](downloads/P4E%20-%20Complete%20Course%20Reader.pdf)
+
+The reader includes the course outline, study guide, and both Mini Project and Engineering GUI chapters. The ZIP contains the same 23 exact notebook snapshots listed below.
+
 ## P4E lectures (20 notebooks)
 
 | Lecture | GitHub source | Open in Colab |
